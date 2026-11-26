@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Espinar Gol - Canchas deportivas de Fútbol 7 y Fútbol 6 en Yauri, Espinar." />
+  <title>Espinar Gol | Inicio</title>
+  <link rel="stylesheet" href="./estilos.css" />
+</head>
+<body>
+
+  <div class="franja-espinar" aria-hidden="true">
+    <span class="color-rojo"></span>
+    <span class="color-amarillo"></span>
+    <span class="color-verde"></span>
+  </div>
+
+  <header class="barra-navegacion">
+    <div class="contenedor-nav">
+      <a href="./index.html" class="marca">
+        <span>Espinar Gol</span>
+        <span class="etiqueta-zona">Yauri - Espinar</span>
+      </a>
+
+      <nav class="enlaces-nav" aria-label="Navegación principal">
+        <a href="./index.html" class="enlace-nav activo">Inicio</a>
+        <a href="./canchas.html" class="enlace-nav">Canchas y Comentarios</a>
+        <a href="./reservas.html" class="enlace-nav">Mis Reservas</a>
+      </nav>
+
+      <a href="./reservas.html" class="boton-reservas">
+        <span>Reservas</span>
+        <span id="contador-nav" class="contador-reservas">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="contenido-principal">
+
+    <section class="portada-hero" aria-labelledby="titulo-principal">
+      <div>
+        <h1 id="titulo-principal">Espinar Gol — Canchas Deportivas en Yauri</h1>
+        <p>
+          Conoce nuestras instalaciones deportivas de Fútbol 7 y Fútbol 6 en la provincia de Espinar.
+          Revisa nuestras tarifas para partidos recreativos o campeonatos e ingresa al apartado de Canchas para reservar tu horario.
+        </p>
+      </div>
+      <a href="./canchas.html" class="boton boton-acento boton-grande">
+        Ir a Reservar Cancha
+      </a>
+    </section>
+
+    <section class="grilla-beneficios" aria-label="Modalidades deportivas disponibles">
+      <article class="tarjeta-beneficio">
+        <h3>Fútbol 7 Deportivo</h3>
+        <p>Canchas amplias con grass sintético de alta densidad e iluminación LED para jugar de día o noche.</p>
+      </article>
+      <article class="tarjeta-beneficio">
+        <h3>Fútbol 6 Deportivo</h3>
+        <p>Campos cerrados protegidos del clima de altura para partidos dinámicos en Yauri.</p>
+      </article>
+      <article class="tarjeta-beneficio">
+        <h3>Eventos y Campeonatos</h3>
+        <p>Tarifa estándar para partidos con amigos o tarifa especial para torneos institucionales y eventos.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="subtitulo-canchas">
+      <h2 id="subtitulo-canchas" class="titulo-seccion">
+        Nuestras 3 Canchas Deportivas en Espinar
+      </h2>
+      <div id="app-inicio-canchas"></div>
+    </section>
+
+    <section aria-labelledby="subtitulo-tarifas" class="seccion-espaciada">
+      <h2 id="subtitulo-tarifas" class="titulo-seccion">
+        Cuadro Referencial de Tarifas por Hora
+      </h2>
+      <table class="tabla-tarifas">
+        <thead>
+          <tr>
+            <th>Cancha Deportiva</th>
+            <th>Tipo</th>
+            <th>Tarifa Normal (Jugar)</th>
+            <th>Tarifa Evento / Campeonato</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Complejo Deportivo Los K'anas</td>
+            <td>Fútbol 7</td>
+            <td>S/ 20.00 / hora</td>
+            <td>S/ 35.00 / hora</td>
+          </tr>
+          <tr>
+            <td>Cancha Sintética El Sol</td>
+            <td>Fútbol 6</td>
+            <td>S/ 20.00 / hora</td>
+            <td>S/ 35.00 / hora</td>
+          </tr>
+          <tr>
+            <td>Cancha Deportiva San Martín</td>
+            <td>Fútbol 7</td>
+            <td>S/ 20.00 / hora</td>
+            <td>S/ 35.00 / hora</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Espinar Gol 2026 — Yauri, Espinar, Cusco. | <strong>Autor: Rubinho Naymar Ollachica Huillca</strong></p>
+  </footer>
+
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script src="./src/servicios/servicios.js"></script>
+  <script type="text/babel" src="./src/js/componentes.js"></script>
+  <script type="text/babel" src="./src/js/app.js"></script>
+</body>
+</html>
